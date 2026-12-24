@@ -3,7 +3,7 @@ An IoT-based environment monitoring system which uses ESP32, DHT11 and OLED disp
 This system will detect the temperature and humidity inside a room using DHT11 sensor and display the result on OLED screen in real time.
 The code has been written using Arduino framework for the ESP32 microcontroller.
 
-### 📌 Project Overview
+###  Project Overview
 
 The ESP32 module collects data from a DHT11 sensor every two seconds, checks whether the data are correct, calculates the heat Index, and draws the results on a SSD1305 OLED screen; in case of failure in data collection, an error is displayed on the screen instead of the wrong values.
 
@@ -13,15 +13,15 @@ Here is a list of the communication techniques employed in this project:
     
 - **ESP32** -> **OLED**: the display communicates via **I2C** interface (2 wires: SDA and SCL, device address `0x3C`).
     
-## ✨ Features
+##  Features
 
-- 🌡️ Temperature (°C and °F) real-time monitoring 
-- 💧 Humidity real-time monitoring
-- 🥵Heat Index computation
+- Temperature (°C and °F) real-time monitoring 
+- Humidity real-time monitoring
+- Heat Index computation
 - ⚠️ If the sensor reading is invalid, an error message appears on the display (`isnan` test)
 - 2 second refresh rate (matching the DHT11 capabilities)
 
-## 🧰 Components Used
+## Components Used
 
 | Component                                                     | Purpose                        |
 | ------------------------------------------------------------- | ------------------------------ |
@@ -30,7 +30,7 @@ Here is a list of the communication techniques employed in this project:
 | 0.96" OLED display (SSD1306, 128x64, I2C)                     | Visual display                 |
 | Breadboard +jumper wires                                      | Prototyping                    |
 
-## 🔌 Pin Connections
+## Pin Connections
 
 | Component | Module pin | ESP32 pin     |
 | --------- | ---------- | ------------- |
@@ -67,7 +67,7 @@ DHT11 Sensor
 5. `display.display()` function will push data from the buffer into OLED via I2C.
 6. Loop waits for 2 seconds and repeats.
 
-## 📚Libraries
+## Libraries
 
 - DHT sensor library (Adafruit)
 - Adafruit Unified Sensor
@@ -79,14 +79,14 @@ DHT11 Sensor
 ![Description](./images/montage.jpg)
 
 ![The image of the display](./images/screen.jpg)
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **C++ / Arduino**
 - **ESP32**
 - I2C, single-wire sensor protocol
 - DHT11, SSD1306 OLED 
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ESP32-Smart-Environment-Monitor/
@@ -99,7 +99,7 @@ ESP32-Smart-Environment-Monitor/
     └── screen.jpg
 ```
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 - Use of `millis()` in place of `delay()`
 - Increased font size and cleaner display for the temperature 
@@ -117,6 +117,6 @@ ESP32-Smart-Environment-Monitor/
 - The display buffer: drawing functions only change memory until `display()` is called
 - Handling sensor failures instead of showing invalid data
 
-### 👩‍💻 Author
+###  Author
 
 Alice Mpabuye GitHub | Linkedln
